@@ -1,3 +1,5 @@
+![MK-VisualVault — project banner](assets/banner.svg)
+
 # MK VisualVault
 
 Local-first image workspace that runs entirely in your browser — crop, resize, compress, convert, clean, and organize images without uploading them anywhere.
